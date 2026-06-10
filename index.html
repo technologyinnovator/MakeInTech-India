@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MakeInTech India — Software & Digital Agency</title>
+  <meta name="description" content="We build websites, automations, and full-stack software for businesses. Website design offered free of cost." />
+  <meta property="og:title" content="MakeInTech India — Software & Digital Agency" />
+  <meta property="og:description" content="We build software that moves businesses forward." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── Navigation ─────────────────────────────────────────── -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav-inner container">
+      <a href="#hero" class="nav-logo" aria-label="Home">MakeInTech<span>.</span></a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="nav-drawer" id="navDrawer" aria-hidden="true" role="dialog" aria-label="Mobile menu">
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+    <ul role="list">
+      <li><a href="#about"    class="drawer-link">About</a></li>
+      <li><a href="#services" class="drawer-link">Services</a></li>
+      <li><a href="#process"  class="drawer-link">Process</a></li>
+      <li><a href="#contact"  class="drawer-link">Contact</a></li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <main>
+
+    <!-- ─── Hero ───────────────────────────────────────────────── -->
+    <section class="hero" id="hero" aria-label="Introduction">
+
+      <!-- Full-viewport particle canvas (background layer) -->
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+      <!-- CSS fallback shown when WebGL is unavailable -->
+      <div class="hero-fallback" id="heroFallback" aria-hidden="true"></div>
+
+      <!-- Text overlay (sits on top of canvas, z-index 1) -->
+      <div class="hero-overlay">
+        <div class="container">
+          <div class="hero-text">
+            <p class="hero-eyebrow">Now accepting new projects</p>
+            <h1 class="hero-name">
+              We Build<br />
+              <span class="gradient-text">Software.</span>
+            </h1>
+            <p class="hero-tagline">From websites to full-stack apps —<br />we move businesses forward.</p>
+            <div class="hero-actions">
+              <a href="#services" class="btn btn-primary">Explore Services</a>
+              <a href="#contact"  class="btn btn-ghost">Get in Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ─── About ──────────────────────────────────────────────── -->
+    <section class="section about" id="about" aria-label="About us">
+      <div class="container">
+        <div class="about-inner">
+          <div class="about-meta">
+            <div class="label">About us</div>
+            <div class="about-stats" aria-label="Quick facts">
+              <div class="stat">
+                <strong>Full-Stack</strong>
+                <span>Web & Backend</span>
+              </div>
+              <div class="stat">
+                <strong>Fast</strong>
+                <span>Fixed-price delivery</span>
+              </div>
+              <div class="stat">
+                <strong>Global</strong>
+                <span>Remote-first</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-body">
+            <h2 class="reveal">Turning ideas into<br />working software.</h2>
+            <p class="reveal">We are a software team that partners with startups, small businesses, and entrepreneurs to build products they're proud of — from clean marketing sites to complex automations and full-stack applications.</p>
+            <p class="reveal">Our work spans web development, API architecture, workflow automation, and technical consulting. Every engagement starts with understanding what actually matters to you, not what looks good on a spec sheet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Services ───────────────────────────────────────────── -->
+    <section class="section services" id="services" aria-label="Services">
+      <div class="container">
+        <div class="section-header">
+          <div class="label">What we offer</div>
+          <h2 class="section-title reveal">Services built<br />around your goals.</h2>
+        </div>
+
+        <div class="services-grid" role="list">
+
+          <!-- Website Design — FREE -->
+          <article class="service-card featured reveal" data-delay="0" role="listitem">
+            <div class="service-badge" aria-label="Free of cost">
+              <svg viewBox="0 0 16 16" fill="currentColor" width="12" height="12" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.873 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></svg>
+              Free of Cost
+            </div>
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Website Design</h3>
+            <p>A professional, custom-designed website for your business. No templates. Clean, fast, mobile-first, and built to convert visitors into clients.</p>
+            <a href="#contact" class="service-link" aria-label="Claim your free website">Claim yours →</a>
+          </article>
+
+          <!-- Workflow Automation -->
+          <article class="service-card reveal" data-delay="100" role="listitem">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3>Workflow Automation</h3>
+            <p>Eliminate repetitive work. We connect your tools, automate data flows, and build custom scripts that save your team hours every week.</p>
+            <a href="#contact" class="service-link">Let's automate →</a>
+          </article>
+
+          <!-- Software Development -->
+          <article class="service-card reveal" data-delay="200" role="listitem">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Software Development</h3>
+            <p>Full-stack development for web apps, internal tools, and MVPs. From database schema to deployed product, we handle the complete build.</p>
+            <a href="#contact" class="service-link">Start building →</a>
+          </article>
+
+          <!-- API Integration -->
+          <article class="service-card reveal" data-delay="300" role="listitem">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </div>
+            <h3>API Integration</h3>
+            <p>Connect your platforms, unify your data. We design and integrate REST and GraphQL APIs that keep your systems talking to each other reliably.</p>
+            <a href="#contact" class="service-link">Connect systems →</a>
+          </article>
+
+          <!-- Technical Consulting -->
+          <article class="service-card reveal" data-delay="400" role="listitem">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+            </div>
+            <h3>Technical Consulting</h3>
+            <p>Architecture reviews, tech stack decisions, code audits. Get expert guidance before committing to a direction that's hard to reverse.</p>
+            <a href="#contact" class="service-link">Book a session →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Process ─────────────────────────────────────────────── -->
+    <section class="section process" id="process" aria-label="How it works">
+      <div class="container">
+        <div class="section-header">
+          <div class="label">How it works</div>
+          <h2 class="section-title reveal">Simple process,<br />clear expectations.</h2>
+        </div>
+
+        <ol class="process-steps" aria-label="Project process steps">
+          <li class="process-step reveal" data-delay="0">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-body">
+              <h3>Discovery</h3>
+              <p>We start with a free call to understand your goals, constraints, and timeline. No obligation, no jargon.</p>
+            </div>
+          </li>
+          <li class="process-step reveal" data-delay="100">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-body">
+              <h3>Proposal</h3>
+              <p>We send a clear scope, timeline, and fixed price. No surprises, no open-ended hourly billing.</p>
+            </div>
+          </li>
+          <li class="process-step reveal" data-delay="200">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-body">
+              <h3>Build</h3>
+              <p>We build in focused sprints with check-ins along the way. You see progress, not a black box.</p>
+            </div>
+          </li>
+          <li class="process-step reveal" data-delay="300">
+            <div class="step-number" aria-hidden="true">04</div>
+            <div class="step-body">
+              <h3>Launch</h3>
+              <p>Deployed, tested, and handed off with documentation. Ongoing support available if you need it.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ─── Contact ─────────────────────────────────────────────── -->
+    <section class="section contact" id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="contact-inner">
+
+          <div class="contact-left">
+            <div class="label">Get in touch</div>
+            <h2 class="reveal">Let's build<br />something great.</h2>
+            <p class="reveal">Whether you have a detailed brief or just an idea, reach out. We reply to every message within 24 hours.</p>
+            <!-- CUSTOMIZE: replace with your company email -->
+            <a href="mailto:sanjayknowsit@gmail.com" class="contact-email">
+              sanjayknowsit@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-right reveal">
+            <!--
+              FORMSPREE SETUP:
+              1. Go to https://formspree.io and sign up (free tier: 50 submissions/month).
+              2. Click "New Form", name it, and copy the form ID (e.g. xpwzabcd).
+              3. Replace YOUR_FORM_ID below with that ID.
+            -->
+            <form
+              class="contact-form"
+              id="contactForm"
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST"
+              novalidate
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="your@email.com" autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="service">Interested in</label>
+                <select id="service" name="service">
+                  <option value="">Select a service…</option>
+                  <option value="website">Website Design (Free)</option>
+                  <option value="automation">Workflow Automation</option>
+                  <option value="development">Software Development</option>
+                  <option value="api">API Integration</option>
+                  <option value="consulting">Technical Consulting</option>
+                  <option value="other">Other / Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Tell us about your project…" rows="5"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span class="btn-label">Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ─────────────────────────────────────────────────── -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="Back to top">MakeInTech<span>.</span></a>
+          <p>Building software that matters.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <!-- CUSTOMIZE: update href values with your real profile URLs -->
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <!-- CUSTOMIZE: replace with your company email -->
+          <a href="mailto:sanjayknowsit@gmail.com" aria-label="Send email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> MakeInTech India. Built with care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Three.js via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
