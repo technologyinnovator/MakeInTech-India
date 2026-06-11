@@ -127,7 +127,7 @@
         });
 
         if (res.ok) {
-          showStatus('Message sent! I\'ll be in touch within 24 hours.', 'success');
+          showStatus('Message sent! We\'ll be in touch within 24 hours.', 'success');
           form.reset();
         } else {
           const data = await res.json().catch(() => ({}));
